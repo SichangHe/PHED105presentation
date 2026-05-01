@@ -4,15 +4,17 @@
   "private": true,
   "scripts": {
     "build": "slidev build",
+    "build:paper": "node scripts/build-paper.mjs",
     "dev": "slidev --open",
     "export": "slidev export"
   },
   "dependencies": {
-    "@oxc-parser/binding-darwin-x64": "^0.117.0",
-    "@rollup/rollup-darwin-x64": "^4.59.0",
     "@slidev/cli": "^52.14.1",
     "@slidev/theme-default": "latest",
     "@slidev/theme-seriph": "latest",
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.0",
+    "puppeteer": "^24.42.0",
     "vue": "^3.5.29"
   }
 }
